@@ -1,0 +1,41 @@
+:root {
+    --offline-bg-base: #101010;
+    --offline-bg-layer:
+        url("garage-dots.svg?v=11"),
+        linear-gradient(180deg, #111111 0%, #101010 100%);
+}
+
+html, body {
+    --rk-dark: var(--offline-bg-base) !important;
+    --rk-bg-layer: var(--offline-bg-layer) !important;
+    background-color: var(--offline-bg-base) !important;
+    background-image: var(--offline-bg-layer) !important;
+    background-attachment: fixed !important;
+    background-position: 0 0, 0 0 !important;
+    background-repeat: repeat, repeat !important;
+    background-size: 14px 14px, auto !important;
+}
+
+body.offline-bg-safe,
+#main-content,
+.content-area,
+.main-content {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+.currency-safe,
+.log-price,
+.revenue-text,
+.receipt-value,
+#live_total,
+#est_total,
+[class*="currency"],
+[class*="price"],
+[class*="rate"],
+[class*="total"],
+[id*="amount"],
+[class*="amount"],
+option {
+    font-family: "Orbitron", "Segoe UI Symbol", "Arial Unicode MS", "Noto Sans", "DejaVu Sans", "Segoe UI", Arial, sans-serif;
+}

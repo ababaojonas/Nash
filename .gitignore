@@ -1,0 +1,8 @@
+backups/
+uploads/
+debug.log
+installer_output/
+xampp-installer.exe
+*.zip
+*.log
+.git/
